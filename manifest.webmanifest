@@ -1,0 +1,31 @@
+{
+ "name": "Critter Bombers",
+ "short_name": "Critter Bombers",
+ "description": "A raccoon and a possum fly a bomber against the squirrel army. Includes Ari mode and School mode.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#1a2230",
+ "theme_color": "#2f4a6b",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
